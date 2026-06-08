@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JS TEST 2</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 40px;
+        background-color: #f4f4f4;
+      }
+      .container {
+        max-width: 600px;
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        margin: 0 auto;
+      }
+      h2 {
+        color: #333;
+        border-bottom: 2px solid #ddd;
+        padding-bottom: 10px;
+      }
+      .task-card {
+        margin-bottom: 20px;
+        padding: 15px;
+        background: #fafafa;
+        border-left: 5px solid #007bff;
+        border-radius: 4px;
+      }
+      p {
+        font-size: 16px;
+        font-weight: bold;
+        margin: 0 0 10px 0;
+      }
+      .btn-link {
+        display: inline-block;
+        background-color: #007bff;
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        font-size: 14px;
+        border-radius: 4px;
+      }
+      .btn-link:hover {
+        background-color: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2><center>JavaScript Test: 2</center></h2>
+
+      <div class="task-card">
+        <p>
+          1) Write a program that takes a string from the user and:<br /><br />
+          Converts it to uppercase.<br />
+          Counts the number of characters. <br />Replaces all spaces with
+          underscores (_).
+        </p>
+        <h3>Source Code:</h3>
+        <pre><code>
+        var userInput = prompt("Enter a string:");
+
+      
+        var upperCaseString = userInput.toUpperCase();
+
+    
+        var characterCount = userInput.length;
+
+       
+        var underscoredString = userInput.replaceAll(" ", "_");
+
+        
+        document.write("&lt;b&gt;Original String:&lt;/b&gt; " + userInput + "&lt;br&gt;");
+        document.write("&lt;b&gt;Uppercase:&lt;/b&gt; " + upperCaseString + "&lt;br&gt;");
+        document.write("&lt;b&gt;Character Count:&lt;/b&gt; " + characterCount + "&lt;br&gt;");
+        document.write(
+          "&lt;b&gt;With Underscores:&lt;/b&gt; " + underscoredString.toUpperCase() + "&lt;br&gt;",
+        );
+      </code></pre>
+        <a href="task1.html" target="_blank" class="btn-link">Run Code</a>
+      </div>
+
+      <div class="task-card">
+        <p>
+          2) Find the factorial of a number using a loop.<br /><br />
+          Example: 5! = 5 × 4 × 3 × 2 × 1 = 120
+        </p>
+        <h3>Source Code:</h3>
+        <pre><code>
+     var num = prompt("Enter a number to find its factorial:");
+
+      var factorial = 1;
+
+      for (var i = num; i >= 1; --i) {
+        factorial = factorial * i;
+      }
+
+      document.write("&lt;h3&gt;Factorial Calculation&lt;/h3&gt;");
+      document.write("&lt;b&gt;Input Number:&lt;/b&gt; " + num + "&lt;br&gt;");
+      document.write("&lt;b&gt;Factorial (" + num + "!):&lt;/b&gt; " + factorial + "&lt;br&gt;");</code></pre>
+        <a href="task2.html" target="_blank" class="btn-link">Run Code</a>
+      </div>
+
+      <div class="task-card">
+        <p>
+          3) Write a program that takes a decimal number from the user and:<br /><br />
+          Rounds it to the nearest integer.<br />
+          Rounds it to 2 decimal places.
+        </p>
+        <h3>Source Code:</h3>
+        <pre><code>      
+      var userInput = prompt("Enter a decimal number (e.g., 5.678):");
+
+      var num = parseFloat(userInput);
+
+      var nearestInteger = Math.round(num);
+
+      var twoDecimalPlaces = num.toFixed(2);
+
+      document.write("&lt;b&gt;Original Number:&lt;/b&gt; " + num + "&lt;br&gt;");
+      document.write("&lt;b&gt;Nearest Integer:&lt;/b&gt; " + nearestInteger + "&lt;br&gt;");
+      document.write("&lt;b&gt;2 Decimal Places:&lt;/b&gt; " + twoDecimalPlaces + "&lt;br&gt;");</code></pre>
+        <a href="task3.html" target="_blank" class="btn-link">Run Code</a>
+      </div>
+    </div>
+  </body>
+</html>

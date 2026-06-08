@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Question No: 1</title>
+  </head>
+  <body>
+    <script>
+        var userInput = prompt("Enter a string:");
+
+      
+        var upperCaseString = userInput.toUpperCase();
+
+    
+        var characterCount = userInput.length;
+
+       
+        var underscoredString = userInput.replaceAll(" ", "_");
+
+        
+        document.write("<b>Original String:</b> " + userInput + "<br>");
+        document.write("<b>Uppercase:</b> " + upperCaseString + "<br>");
+        document.write("<b>Character Count:</b> " + characterCount + "<br>");
+        document.write(
+          "<b>With Underscores:</b> " + underscoredString.toUpperCase() + "<br>",
+        );
+    </script>
+  </body>
+</html>

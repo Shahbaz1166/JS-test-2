@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Question No:3</title>
+  </head>
+  <body>
+    <script>
+      var userInput = prompt("Enter a decimal number (e.g., 5.678):");
+
+      var num = parseFloat(userInput);
+
+      var nearestInteger = Math.round(num);
+
+      var twoDecimalPlaces = num.toFixed(2);
+
+      document.write("<b>Original Number:</b> " + num + "<br>");
+      document.write("<b>Nearest Integer:</b> " + nearestInteger + "<br>");
+      document.write("<b>2 Decimal Places:</b> " + twoDecimalPlaces + "<br>");
+    </script>
+  </body>
+</html>
